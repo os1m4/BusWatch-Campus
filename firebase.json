@@ -1,0 +1,1 @@
+{"firestore":{"rules":"firestore.rules"},"flutter":{"platforms":{"android":{"default":{"projectId":"buswatch-campus","appId":"1:292556659946:android:1e4231b9d699301fb5cb93","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"buswatch-campus","configurations":{"android":"1:292556659946:android:1e4231b9d699301fb5cb93"}}}}}}

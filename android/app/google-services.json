@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292556659946",
+    "project_id": "buswatch-campus",
+    "storage_bucket": "buswatch-campus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292556659946:android:1e4231b9d699301fb5cb93",
+        "android_client_info": {
+          "package_name": "com.example.buswatch_campus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-NCHMD9eOayYt5A2po36pnDJfeHlsUps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
